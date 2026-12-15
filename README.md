@@ -6,7 +6,7 @@ Built by **Sreejitha Nitturu** using **Microsoft Power BI Online on macOS**.
 
 ## View the dashboard
 
-[Open the dashboard PDF](Smoking_Health_Analysis_Dashboard.pdf)
+[Open the dashboard PDF](Smoking%20and%20Health%20Analysis%20Dashboard.pdf)
 
 The PDF provides a static view of the three report pages. The Power BI report includes synchronized Gender, Region, and Age Group slicers.
 
